@@ -1,0 +1,22 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "ok": "OK"
+  },
+  "buttons": {
+    "start": "Start game",
+    "play": "Play now"
+  },
+  "profile": {
+    "edit": {
+      "username": "Edit username"
+    }
+  },
+  "settings": {
+    "audio": {
+      "music": "Music",
+      "sfx": "Sound effects"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء"
+  },
+  "buttons": {
+    "start": "بدء اللعبة"
+  },
+  "profile": {
+    "edit": {
+      "username": "تعديل اسم المستخدم"
+    }
+  }
+}

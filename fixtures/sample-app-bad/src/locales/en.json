@@ -1,0 +1,26 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "buttons": {
+    "start": "Start game"
+  },
+  "profile": {
+    "edit": {
+      "username": "Edit username"
+    }
+  },
+  "settings": {
+    "audio": {
+      "music": "Music"
+    }
+  },
+  "old": {
+    "shop": {
+      "banner": {
+        "subtitle": "This key is never used"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+node_modules
+.lancedb
+*.log
+.DS_Store
+fixtures
+tsconfig.json
+src
+react-native-i18n-guard-plan.md
+README.md

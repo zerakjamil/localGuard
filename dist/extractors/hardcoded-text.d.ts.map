@@ -1,0 +1,1 @@
+{"version":3,"file":"hardcoded-text.d.ts","sourceRoot":"","sources":["../../src/extractors/hardcoded-text.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,CAAC,MAAM,cAAc,CAAC;AAElC,OAAO,EAAE,MAAM,EAAE,OAAO,EAAkB,MAAM,UAAU,CAAC;AAE3D,wBAAgB,oBAAoB,CAClC,QAAQ,EAAE,MAAM,EAChB,IAAI,EAAE,MAAM,EACZ,GAAG,EAAE,CAAC,CAAC,IAAI,EACX,MAAM,EAAE,MAAM,GACb,OAAO,EAAE,CAiFX"}
